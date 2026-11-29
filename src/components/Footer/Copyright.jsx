@@ -3,7 +3,7 @@ const Copyright = () => {
 
   const promoItems = [
     {
-      title: "Shipping All Across Pakistan",
+      title: "Shipping All Over The World",
       icon: (
         <svg
           className="w-5 h-5 "
@@ -43,7 +43,7 @@ const Copyright = () => {
       ),
     },
     {
-      title: "5.0 star rating",
+      title: "4.6 star rating",
       icon: (
         <svg
           className="w-5 h-5 "
@@ -69,9 +69,9 @@ const Copyright = () => {
           {promoItems.map((item, index) => (
             <div
               key={index}
-              className="flex items-center justify-center gap-2 p-2.5 sm:p-3 rounded-lg bg-gray-50 border border-gray-100 hover:bg-orange-50 transition-colors text-center"
+              className="flex items-center justify-center gap-2 p-2.5 sm:p-3 rounded-lg bg-green-50 border border-green-100 hover:bg-green-100 transition-colors text-center"
             >
-              <div className="text-orange-500">
+              <div className="text-green-700">
                 {item.icon}
               </div>
               <span className="text-xs sm:text-sm font-medium text-gray-700">
@@ -83,9 +83,9 @@ const Copyright = () => {
       </div>
 
       {/* Bottom Copyright Text */}
-      <div className="border-t border-gray-100 py-3 sm:py-4 bg-gray-50">
-        <p className="text-center text-xs sm:text-sm text-gray-500 px-4">
-          &copy; {year} Halloween Store. All rights reserved.
+      <div className="border-t border-gray-100 py-3 sm:py-4 bg-linear-to-r from-green-800 to-green-700">
+        <p className="text-center text-xs sm:text-sm text-gray-200 px-4">
+          &copy; {year} Health Vanta. All rights reserved.
         </p>
       </div>
     </footer>

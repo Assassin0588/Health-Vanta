@@ -1,16 +1,14 @@
-import React from 'react'
-
-const Card = ({ image, title, description, price, badge, buttonText = "Add to Cart", onButtonClick, onCartClick, onImageClick,
+const Card = ({ image, title, description, price , buttonText = "Add to Cart", onButtonClick, onCartClick, onImageClick,
 }) => {
   return (
-    <div className="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 flex flex-col border border-gray-100">
+    <div className="bg-white rounded-xl shadow-md  hover:shadow-xl flex flex-col border overflow-hidden border-gray-200 hover:border-green-300 hover:scale-105 transition-transform duration-500" >
       {/* Card Image with optional badge */}
-      <div className="relative h-50 sm:h-75 w-full bg-gray-100 overflow-hidden cursor-pointer group">
+      <div className="relative  object-cover sm:h-50  bg-gray-100  cursor-pointer group">
         {image ? (
           <img
             src={image}
             alt={title || "Card image"}
-            className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
+            className="w-400px h-250px object-cover "
             onClick={onImageClick}
           />
         ) : (
@@ -21,18 +19,16 @@ const Card = ({ image, title, description, price, badge, buttonText = "Add to Ca
             No Image
           </div>
         )}
-        <span className="absolute top-2 right-2 bg-orange-400 text-white text-xs font-semibold px-2.5 py-1 rounded-full shadow pointer-events-none">
-          {badge}
-        </span>
       </div>
 
       {/* Card Content */}
-      <div className="p-4 flex-1 flex flex-col justify-between">
+      <div className="p-4 mt-0 md:mt-12 flex-1 flex flex-col justify-between">
         <div>
-          <h3 className="text-base sm:text-lg font-bold text-gray-800 line-clamp-1 mb-1">
+          <h3 className="font-bold text-base sm:text-lg text-green-700">Title</h3>
+          <h3 className="text-base sm:text-lg font-bold text-gray-800 line-clamp-2 mb-1">
             {title}
           </h3>
-
+          <h3 className="font-bold text-base sm:text-lg text-green-700">Description</h3>
           <p className="text-xs sm:text-sm text-gray-600 line-clamp-2  mb-3">
             {description}
           </p>
@@ -40,7 +36,7 @@ const Card = ({ image, title, description, price, badge, buttonText = "Add to Ca
 
         {/* Price & Action Button */}
         <div className="flex items-center justify-between pt-2 border-t border-gray-100 mt-auto gap-2">
-          <span className="text-base sm:text-xl font-bold text-orange-400 whitespace-nowrap">
+          <span className="text-base sm:text-xl font-bold text-green-700 whitespace-nowrap">
             {price}
           </span>
 
@@ -48,7 +44,7 @@ const Card = ({ image, title, description, price, badge, buttonText = "Add to Ca
             <button
               type="button"
               onClick={onButtonClick}
-              className="bg-orange-400 hover:bg-orange-500 active:bg-orange-600 text-white text-xs sm:text-sm font-medium px-3 sm:px-4 py-2 rounded-lg transition-colors duration-200 cursor-pointer whitespace-nowrap"
+              className="bg-green-700 hover:bg-green-800 active:bg-green-900 text-white text-xs sm:text-sm font-medium px-3 sm:px-8 py-2 rounded-lg transition-colors duration-200 cursor-pointer whitespace-nowrap"
             >
               {buttonText}
             </button>
@@ -56,7 +52,7 @@ const Card = ({ image, title, description, price, badge, buttonText = "Add to Ca
               type="button"
               title="Add to cart"
               aria-label="Add to cart"
-              className="bg-orange-400 text-white p-2 rounded-lg hover:bg-orange-500 active:bg-orange-600 transition-colors duration-200 cursor-pointer "
+              className="bg-gray-200 text-green-800 py-2 px-4  rounded-lg hover:bg-green-700 hover:text-white active:bg-green-800 transition-colors duration-200 cursor-pointer"
               onClick={onCartClick}
             >
               <svg

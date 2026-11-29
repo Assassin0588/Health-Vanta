@@ -31,7 +31,7 @@ const Add = () => {
       <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full">
         <div className="flex items-center justify-between mb-8">
           <div>
-            <h1 className="text-3xl font-bold text-gray-900">Your Cart</h1>
+            <h1 className="text-3xl font-bold text-green-900">Your Cart</h1>
             <p className="text-gray-500 mt-1">
               {cartItems.length} {cartItems.length === 1 ? 'item' : 'items'} in your basket
             </p>
@@ -48,7 +48,7 @@ const Add = () => {
 
         {cartItems.length === 0 ? (
           <div className="bg-white rounded-xl shadow-sm p-12 text-center border border-gray-100">
-            <div className="w-16 h-16 bg-orange-100 text-orange-500 rounded-full flex items-center justify-center mx-auto mb-4">
+            <div className="w-16 h-16 bg-green-100 text-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
               <svg xmlns="http://www.w3.org/2000/svg" className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
               </svg>
@@ -57,7 +57,7 @@ const Add = () => {
             <p className="text-gray-500 text-sm mt-1 mb-6">Looks like you haven't added any items yet.</p>
             <Link
               to="/home"
-              className="inline-block bg-orange-400 hover:bg-orange-500 text-white font-medium px-6 py-2.5 rounded-lg transition-colors"
+              className="inline-block bg-green-700 hover:bg-green-800 text-white font-medium px-6 py-2.5 rounded-lg transition-colors"
             >
               Back to Home
             </Link>
@@ -67,10 +67,10 @@ const Add = () => {
             {cartItems.map((item) => (
               <div
                 key={item.id}
-                className="bg-white rounded-xl shadow-md border border-gray-100 overflow-hidden flex flex-col justify-between hover:scale-105 transition-all duration-300 cursor-pointer"
+                className="bg-white rounded-xl shadow-md border border-gray-100 overflow-hidden flex flex-col justify-between hover:scale-105 hover:border hover:border-green-300 transition-all duration-300 cursor-pointer"
               >
                 {item.image && (
-                  <div className="h-75 w-full bg-gray-100 overflow-hidden">
+                  <div className="h-65 w-full bg-gray-100 overflow-hidden">
                     <img
                       src={item.image}
                       alt={item.title}
@@ -80,11 +80,14 @@ const Add = () => {
                 )}
                 <div className="p-4 flex-1 flex flex-col justify-between">
                   <div>
+                    <h3 className="font-bold text-base sm:text-lg text-green-700">Title</h3>
                     <h3 className="font-bold text-lg text-gray-800">{item.title}</h3>
+                    <h3 className="font-bold text-base sm:text-lg text-green-700">Description</h3>
                     <p className="text-sm text-gray-500 line-clamp-2 mt-1">{item.description}</p>
                   </div>
                   <div className="flex items-center justify-between pt-4 mt-3 border-t border-gray-100">
-                    <span className="text-lg font-bold text-orange-400">{item.price}</span>
+                    <span className="text-lg font-bold text-green-700">{item.price}</span>
+                    
                     <button
                       onClick={() => handleRemove(item.id)}
                       className="text-red-500 hover:text-red-700 text-sm font-semibold cursor-pointer"
@@ -92,6 +95,12 @@ const Add = () => {
                       Remove
                     </button>
                   </div>
+                  <button
+                      onClick={() => window.open(item.link, '_blank')}
+                      className="mt-2 bg-green-600 text-white text-sm font-medium px-4 py-2 rounded-lg transition-colors cursor-pointer"
+                    >
+                      Buy now
+                    </button>
                 </div>
               </div>
             ))}
