@@ -29,7 +29,7 @@ const Card = ({ image, title, description, price , buttonText = "Add to Cart", o
             {title}
           </h3>
           <h3 className="font-bold text-base sm:text-lg text-green-700">Description</h3>
-          <p className="text-xs sm:text-sm text-gray-600 line-clamp-2  mb-3">
+          <p className="text-xs sm:text-sm text-gray-600 line-clamp-2 mb-3">
             {description}
           </p>
         </div>

@@ -8,6 +8,11 @@ import mitochondrial from "../../../assets/mitochondrial.jpeg"
 import circO2 from "../../../assets/circ.jpeg"
 import nerveFresh from "../../../assets/nerve Fresh.jpeg"
 import smooth from "../../../assets/smooth.jpeg"
+import px7 from "../../../assets/px7.jpeg"
+import gluco from "../../../assets/gluco.jpeg"
+import apf from "../../../assets/apf.jpeg"
+import eye from "../../../assets/eye.jpeg"
+import h from "../../../assets/h.jpeg"
 
 const products = [
   {
@@ -16,8 +21,7 @@ const products = [
     title: "Support Your Cellular Energy. Make More of Every Day.",
     description: "Advanced Mitochondrial Formula is a nutritional supplement designed to complement your wellness routine with a focus on cellular energy and vitality. Explore the formula and ingredient information to learn how it may fit alongside your everyday habits for healthy aging and an active lifestyle.",
     price: "Price : 166.63$  ",
-    badge: "Bestseller",
-    link:"https://www.advancedbionutritionals.com/DS24/Advanced-Mitochondrial/Too-Tired-To-Enjoy-It/HD.htm#aff=asimali873521aa76",
+    link: "https://www.advancedbionutritionals.com/DS24/Advanced-Mitochondrial/Too-Tired-To-Enjoy-It/HD.htm#aff=asimali873521aa76",
   },
   {
     id: 2,
@@ -25,8 +29,7 @@ const products = [
     title: "A Fresh Perspective on Your Wellness Routine.",
     description: "CleanseSana is a supplement featuring plant compounds and live bacterial cultures, presented for people interested in digestive wellness and a thoughtful daily routine. Review the product details and ingredients to see whether it matches your personal preferences and wellness goals.",
     price: "Price : 155.10$ ",
-    badge: "Sale",
-    link:"https://cleansesana.com/cleansesana-pdp-fe#aff=asimali873521aa76",
+    link: "https://cleansesana.com/cleansesana-pdp-fe#aff=asimali873521aa76",
   },
   {
     id: 3,
@@ -34,8 +37,7 @@ const products = [
     title: "Keep Your Wellness Moving Forward.",
     description: "CircO2 is marketed as an oxygen-booster and circulation-support supplement. It is positioned for adults interested in supporting healthy circulation, stamina, and an active lifestyle. Explore the product details and ingredients before deciding whether it belongs in your wellness routine.",
     price: "Price : 128.64$ ",
-    badge: "New",
-    link:'https://www.advancedbionutritionals.com/DS24/Nitric-Oxide-Supplements/Superhuman-At-70/HD.htm#aff=asimali873521aa76',
+    link: 'https://www.advancedbionutritionals.com/DS24/Nitric-Oxide-Supplements/Superhuman-At-70/HD.htm#aff=asimali873521aa76',
   },
   {
     id: 4,
@@ -43,8 +45,7 @@ const products = [
     title: "Simple Smoothies. A Clearer 21-Day Plan.",
     description: "The Official Smoothie Diet is a 21-day digital program built around smoothie recipes and simple, practical meal ideas. It is designed for people who want an approachable structure, more fruit-and-vegetable options, and a straightforward way to explore smoothie-based meals.",
     price: "Price : 26.83$ ",
-    badge: "Trending",
-    link:"https://official.smoothiediet.com/#aff=asimali873521aa76"
+    link: "https://official.smoothiediet.com/#aff=asimali873521aa76"
   },
   {
     id: 5,
@@ -52,9 +53,48 @@ const products = [
     title: "A Thoughtful Routine for Nerve Wellness.",
     description: "Nerve Fresh is a dietary supplement featuring botanical extracts with vitamin and mineral support. It is promoted for people interested in supporting healthy nerve function and general wellness. Read the official ingredient information and consult a qualified professional if you have health concerns or take medication.",
     price: "Price : 177.45$ ",
-    badge: "Trending",
-    link:"https://secure.nervefresh.com/index-nf-ds#aff=asimali873521aa76",
+    link: "https://secure.nervefresh.com/index-nf-ds#aff=asimali873521aa76",
   },
+  {
+    id: 6,
+    image: px7,
+    title: "PX7 Primal Flow – Advanced Men's Wellness & Prostate Support.",
+    description: "As men grow older, maintaining everyday comfort, confidence, energy, and overall well-being becomes increasingly important. PX7 Primal Flow is a men's wellness supplement developed around a specialized blend of ingredients designed to support prostate health and other aspects of male wellness.",
+    price: "Price :75.60$ ",
+    link: "https://www.digistore24.com/redir/434104/asimali873521aa76/ ",
+  },
+  {
+    id: 7,
+    image: gluco,
+    title: "GlucoTrust – Blood Sugar Wellness, Metabolic Support & Nighttime Wellness.",
+    description: "Your daily wellness is influenced by more than what you eat. Your metabolism, sleep quality, nutritional balance, and everyday lifestyle all play an important role in how you feel. GlucoTrust is a nutritional supplement formulated with a combination of botanicals, vitamins, and minerals designed to complement your daily wellness routine. Its formula features ingredients such as Gymnema Sylvestre, cinnamon, chromium, biotin, manganese, zinc, licorice root, and juniper berries.",
+    price: "Price : 75.60$ ",
+    link: "https://getglucotrust.co/#aff=asimali873521aa76 ",
+  },
+  {
+    id: 8,
+    image: apf,
+    title: "Advanced Prostate Formula – 13-In-1 Men's Prostate & Wellness Support.",
+    description: "As men get older, prioritizing everyday wellness, nutritional balance, and healthy aging becomes increasingly important. Advanced Prostate Formula by Advanced Bionutritionals is a multi-ingredient dietary supplement designed for men looking to make prostate wellness part of their daily health routine. Featuring a combination of 13 nutrients and botanical ingredients, this formula brings together traditional plant extracts, antioxidants, vitamins, and minerals in one convenient supplement.",
+    price: "Price : 54.73$ ",
+    link: "https://www.advancedbionutritionals.com/DS24/Advanced-Prostate-Formula/Prostate-Enemy.htm#aff=asimali873521aa76",
+  },
+  {
+    id: 9,
+    image: eye,
+    title: "Advanced Vision Formula – 15-Nutrient Eye Health & Antioxidant Support",
+    description: "Our eyes work continuously throughout the day — from reading and driving to working on screens and navigating everyday life. Supporting eye health with proper nutrition is an important part of maintaining a balanced wellness routine. Advanced Vision Formula by Advanced Bionutritionals is a multi-nutrient dietary supplement featuring a combination of antioxidants, vitamins, and specialized nutrients designed to support everyday eye wellness.",
+    price: "Price : 76.64$ ",
+    link: "https://www.advancedbionutritionals.com/DS24/Advanced-Vision/Tired-Eyes-And-Fatigue/HD.htm#aff=asimali873521aa76",
+  },
+  {
+    id: 10,
+    image: h,
+    title: "Purality Health Hair Renewal – Liposomal Hair & Scalp Wellness Formula.",
+    description: "Hair Renewal — Nourish Your Hair. Elevate Your Confidence. Healthy-looking hair is an important part of feeling confident. Whether you're noticing thinning, increased shedding, or hair that looks less full than it used to, your hair deserves a little extra attention. Purality Health Hair Renewal is a strawberry-flavored liposomal hair wellness formula featuring patented AnaGain™ Nu, biotin, and a blend of carefully selected ingredients designed to complement your daily hair-care routine.",
+    price: "Price : 59.11$ ",
+    link: "https://renewyourhair.com/ds24c/#aff=asimali873521aa76",
+  }
 ]
 
 const Home = () => {
@@ -142,7 +182,7 @@ const Home = () => {
                   {selectedProduct.title}
                 </h2>
                 <h3 className="font-bold text-base sm:text-lg  text-green-700">Description</h3>
-                <p className="text-gray-600 text-sm sm:text-base leading-relaxed mb-4">
+                <p className="text-gray-600 text-justify text-sm sm:text-base leading-relaxed mb-4">
                   {selectedProduct.description}
                 </p>
                 <h3 className="font-bold text-base sm:text-lg text-green-700"></h3>
@@ -173,7 +213,7 @@ const Home = () => {
                   </svg>
                   Add to Cart
                 </button>
-                
+
                 <button
                   type="button"
                   onClick={() => setSelectedProduct(null)}
