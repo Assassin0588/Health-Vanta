@@ -1,16 +1,11 @@
-import { useState, useEffect } from 'react'
+import { useState } from 'react'
 import Navbar from '../../../components/Header/Navbar'
 import { Link } from 'react-router-dom'
 import { message } from 'antd'
 import Copyright from '../../../components/Footer/Copyright'
 
 const Add = () => {
-  const [cartItems, setCartItems] = useState([])
-
-  useEffect(() => {
-    const items = JSON.parse(localStorage.getItem('cart')) || []
-    setCartItems(items)
-  }, [])
+  const [cartItems, setCartItems] = useState(() => JSON.parse(localStorage.getItem('cart')) || [])
 
   const handleRemove = (id) => {
     const updated = cartItems.filter((item) => item.id !== id)
@@ -20,7 +15,7 @@ const Add = () => {
   }
 
   const handleClear = () => {
-    setCartItems("")
+    setCartItems([])
     localStorage.removeItem('cart')
     message.success('Cart cleared')
   }
@@ -70,7 +65,7 @@ const Add = () => {
                 className="bg-white rounded-xl shadow-md border border-gray-100 overflow-hidden flex flex-col justify-between hover:scale-105 hover:border hover:border-green-300 transition-all duration-300 cursor-pointer"
               >
                 {item.image && (
-                  <div className="h-65 w-full bg-gray-100 overflow-hidden">
+                  <div className="aspect-[3/2] w-full bg-gray-100 overflow-hidden">
                     <img
                       src={item.image}
                       alt={item.title}

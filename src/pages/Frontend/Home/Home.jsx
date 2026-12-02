@@ -6,7 +6,7 @@ import Copyright from "../../../components/Footer/Copyright"
 import cleanseSana from "../../../assets/cleansesana.jpeg"
 import mitochondrial from "../../../assets/mitochondrial.jpeg"
 import circO2 from "../../../assets/circ.jpeg"
-import nerveFresh from "../../../assets/nerve Fresh.jpeg"
+import nerveFresh from "../../../assets/nerve fresh.jpeg"
 import smooth from "../../../assets/smooth.jpeg"
 import px7 from "../../../assets/px7.jpeg"
 import gluco from "../../../assets/gluco.jpeg"
@@ -149,7 +149,7 @@ const Home = () => {
           />
 
           {/* Sidebar (Full screen on mobile, right side drawer on desktop) */}
-          <div className="relative z-10 w-full md:w-50% md:max-w-2xl h-full bg-white shadow-2xl flex flex-col overflow-y-auto animate-in slide-in-from-right duration-300">
+          <div className="relative z-10 w-full md:w-1/2 md:max-w-2xl h-full bg-white shadow-2xl flex flex-col overflow-y-auto animate-in slide-in-from-right duration-300">
             {/* Header */}
             <div className="text-right p-4 border-b border-gray-100 sticky top-0 bg-white z-10">
               <button
@@ -165,7 +165,7 @@ const Home = () => {
 
             {/* Image */}
             <div className="px-4 pt-4">
-              <div className="relative w-full h-400px sm:h-200px rounded-xl shadow-sm overflow-hidden bg-gray-100 border border-gray-100">
+              <div className="relative w-full aspect-[3/2] rounded-xl shadow-sm overflow-hidden bg-gray-100 border border-gray-100">
                 <img
                   src={selectedProduct.image}
                   alt={selectedProduct.title}
@@ -177,7 +177,7 @@ const Home = () => {
             {/* Body */}
             <div className="p-6 flex-1 flex flex-col justify-between">
               <div>
-                <h3 className="font-bold text-base sm:text-lg mt-12 text-green-700">Title</h3>
+                <h3 className="font-bold text-base sm:text-lg text-green-700">Title</h3>
                 <h2 className="text-xl sm:text-2xl font-bold text-gray-800 line-clamp-3 mb-3">
                   {selectedProduct.title}
                 </h2>

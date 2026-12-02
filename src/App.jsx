@@ -1,9 +1,9 @@
-import Routes from './pages/Routes'
+import Frontend from './pages/Frontend/index.jsx'
 
 const App = () => {
   return (
     <>
-      <Routes />
+      <Frontend />
     </>
   )
 }
